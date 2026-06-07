@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get It Done</title>
+
+    <!-- font styles -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gwendolyn:wght@400;700&display=swap" rel="stylesheet">
+    <!--  -->
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><button id="theme-btn">Theme</button></li
+        </ul>
+    </header>
+    <div id="heading">
+        <h1 id="title">
+            <span id="static">G</span><span id="dynamic"></span>
+        </h1>
+    </div>
+
+    <div id="user-input">
+        <input id="input-area" type="text" placeholder="Add a job">
+        
+        <button id="due-date-time-btn" onclick="document.getElementById('due-date-time-input').showPicker()">
+        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"><path d="M680-80v-120H560v-80h120v-120h80v120h120v80H760v120h-80Zm-480-80q-33 0-56.5-23.5T120-240v-480q0-33 23.5-56.5T200-800h40v-80h80v80h240v-80h80v80h40q33 0 56.5 23.5T760-720v244q-20-3-40-3t-40 3v-84H200v320h280q0 20 3 40t11 40H200Zm0-480h480v-80H200v80Zm0 0v-80 80Z"/></svg>
+        </button>
+        <input type="datetime-local" id="due-date-time-input" style="display: none;">
+        <button id="add-btn">Add to List</button>
+    </div>
+
+    <div id="job-list">
+        <p>You are all caught up!</p>
+    </div>
+
+    <script src="script_todo.js"></script>
+</body>
+</html>
